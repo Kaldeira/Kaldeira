@@ -1,0 +1,250 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="622" viewBox="0 0 720 350">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#11141c"/>
+      <stop offset="1" stop-color="#151821"/>
+    </linearGradient>
+
+    <filter id="glow" x="-40%" y="-50%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="2.4" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <filter id="soft_glow" x="-40%" y="-50%" width="180%" height="220%">
+      <feGaussianBlur stdDeviation="1.2" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <pattern id="scanlines" width="4" height="12" patternUnits="userSpaceOnUse">
+      <rect width="720" height="1" fill="#ffffff" opacity=".03"/>
+    </pattern>
+
+    <clipPath id="panel_clip">
+      <path d="M20 21 H178 L192 9 H267 L284 29 H700 V312 L658 337 H20 Z"/>
+    </clipPath>
+
+    <clipPath id="title_clip">
+      <rect x="40" y="90" width="480" height="75"/>
+    </clipPath>
+  </defs>
+
+  <rect width="720" height="350" rx="8" fill="#080b10"/>
+
+  <!-- frame -->
+  <path d="M20 21 H178 L192 9 H267 L284 29 H700 V312 L658 337 H20 Z"
+        fill="url(#background)"
+        stroke="#fcee09"
+        stroke-width="2.5"
+        stroke-linejoin="miter"/>
+
+  <path d="M20 21 H178 L192 9 H267 L284 29 H700 V312 L658 337 H20 Z"
+        fill="none"
+        stroke="#fcee09"
+        stroke-width="1"
+        filter="url(#soft_glow)"
+        opacity=".25">
+    <animate attributeName="opacity"
+             values=".18;.35;.2;.32;.18"
+             dur="3.5s"
+             repeatCount="indefinite"/>
+  </path>
+
+  <rect x="33" y="43" width="653" height="270" fill="url(#scanlines)"/>
+
+  <!-- scan -->
+  <g clip-path="url(#panel_clip)">
+    <rect x="26" y="-70" width="670" height="34" fill="#fcee09" opacity=".08">
+      <animate attributeName="y" values="-70;350" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="26" y="-28" width="670" height="8" fill="#00e5ff" opacity=".09">
+      <animate attributeName="y" values="-28;360" dur="3.2s" repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="60" y="96" width="220" height="6" fill="#ff3864" opacity="0">
+      <animate attributeName="opacity"
+               values="0;0;.3;0;0;.2;0"
+               keyTimes="0;.18;.2;.22;.58;.6;1"
+               dur="4s"
+               repeatCount="indefinite"/>
+      <animate attributeName="x"
+               values="60;60;57;63;60;58;60"
+               keyTimes="0;.18;.2;.22;.58;.6;1"
+               dur="4s"
+               repeatCount="indefinite"/>
+    </rect>
+
+    <rect x="130" y="152" width="180" height="4" fill="#00e5ff" opacity="0">
+      <animate attributeName="opacity"
+               values="0;0;.3;0;0;.18;0"
+               keyTimes="0;.28;.3;.32;.82;.84;1"
+               dur="5s"
+               repeatCount="indefinite"/>
+      <animate attributeName="x"
+               values="130;130;127;133;130;128;130"
+               keyTimes="0;.28;.3;.32;.82;.84;1"
+               dur="5s"
+               repeatCount="indefinite"/>
+    </rect>
+  </g>
+
+  <!-- header -->
+  <text x="51" y="70" fill="#ff3864"
+        font-family="monospace" font-size="14" letter-spacing="4">
+    SYSTEM // ACCESS GRANTED
+    <animate attributeName="opacity"
+             values="1;.8;1;.65;1"
+             dur="2.8s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <g font-family="monospace" font-size="7" letter-spacing="1">
+    <text x="550" y="57" fill="#00e5ff" opacity=".7">NC-2077 // SECURE LINK</text>
+    <text x="550" y="70" fill="#fcee09" opacity=".6">ENCRYPTION ACTIVE</text>
+  </g>
+
+  <!-- profile -->
+  <path d="M545 125 V220" stroke="#00e5ff" stroke-width=".8" opacity=".4"/>
+
+  <g font-family="monospace" font-size="7" letter-spacing=".5">
+    <text x="560" y="143" fill="#ff3864" opacity=".85">PROFILE_ID</text>
+    <text x="560" y="157" fill="#00e5ff">KALDEIRA_01</text>
+    <text x="560" y="177" fill="#ff3864" opacity=".85">CLASS</text>
+    <text x="560" y="191" fill="#00e5ff">DEVELOPER</text>
+    <text x="560" y="211" fill="#ff3864" opacity=".85">LOCATION</text>
+    <text x="560" y="225" fill="#00e5ff">BRAZIL // BR</text>
+  </g>
+
+  <!-- title -->
+  <text x="47" y="143" fill="#fcee09"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="55" font-weight="bold"
+        letter-spacing="1" filter="url(#glow)">
+    KALDEIRA_
+    <animate attributeName="opacity"
+             values=".9;1;.92;1;.9"
+             dur="2.4s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <g clip-path="url(#title_clip)">
+    <text x="47" y="143" fill="#00e5ff"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="55" font-weight="bold"
+          letter-spacing="1" opacity="0">
+      KALDEIRA_
+      <animate attributeName="opacity"
+               values="0;0;.18;0;0;.12;0"
+               keyTimes="0;.14;.16;.18;.78;.8;1"
+               dur="4.8s"
+               repeatCount="indefinite"/>
+      <animate attributeName="x"
+               values="47;47;50;45;47;49;47"
+               keyTimes="0;.14;.16;.18;.78;.8;1"
+               dur="4.8s"
+               repeatCount="indefinite"/>
+    </text>
+
+    <text x="47" y="143" fill="#ff3864"
+          font-family="Arial, Helvetica, sans-serif"
+          font-size="55" font-weight="bold"
+          letter-spacing="1" opacity="0">
+      KALDEIRA_
+      <animate attributeName="opacity"
+               values="0;0;.15;0;0;.1;0"
+               keyTimes="0;.14;.16;.18;.78;.8;1"
+               dur="4.8s"
+               repeatCount="indefinite"/>
+      <animate attributeName="x"
+               values="47;47;44;49;47;45;47"
+               keyTimes="0;.14;.16;.18;.78;.8;1"
+               dur="4.8s"
+               repeatCount="indefinite"/>
+    </text>
+  </g>
+
+  <text x="47" y="143" fill="#fcee09"
+        font-family="Arial, Helvetica, sans-serif"
+        font-size="55" font-weight="bold"
+        letter-spacing="1">
+    KALDEIRA_
+  </text>
+
+  <!-- specialization -->
+  <text x="51" y="177" fill="#00e5ff"
+        font-family="monospace" font-size="15" font-weight="bold">
+    C++ / JAVA / REVERSE ENGINEERING / LOW LEVEL
+    <animate attributeName="opacity"
+             values="1;.9;1;.94;1"
+             dur="2.6s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <text x="51" y="215" fill="#d1d5db"
+        font-family="monospace" font-size="10.5">
+    As soon as I learned how to print hello world, I felt the power in my hand.
+  </text>
+
+  <path d="M51 237 H667" stroke="#fcee09" stroke-width="1" opacity=".4"/>
+
+  <!-- tech stack -->
+  <g fill="#080b10" stroke="#fcee09" stroke-width="1">
+    <rect x="51" y="250" width="43" height="23"/>
+    <rect x="100" y="250" width="28" height="23"/>
+    <rect x="134" y="250" width="44" height="23"/>
+    <rect x="184" y="250" width="61" height="23"/>
+    <rect x="251" y="250" width="45" height="23"/>
+    <rect x="302" y="250" width="43" height="23"/>
+    <rect x="351" y="250" width="34" height="23"/>
+    <rect x="391" y="250" width="52" height="23"/>
+    <rect x="449" y="250" width="73" height="23"/>
+    <rect x="530" y="250" width="90" height="23"/>
+  </g>
+
+  <g fill="#fcee09" font-family="monospace"
+     font-size="11.5" font-weight="bold"
+     text-anchor="middle">
+    <text x="72.5" y="266">C++</text>
+    <text x="114" y="266">C</text>
+    <text x="156" y="266">ASM</text>
+    <text x="214.5" y="266">Android</text>
+    <text x="273.5" y="266">JAVA</text>
+    <text x="323.5" y="266">PHP</text>
+    <text x="368" y="266">JS</text>
+    <text x="417" y="266">ImGui</text>
+    <text x="485.5" y="266">Windows</text>
+    <text x="575" y="266">Android</text>
+  </g>
+
+  <!-- status -->
+  <path d="M51 291 H667" stroke="#fcee09" stroke-width=".6" opacity=".2"/>
+
+  <circle cx="59" cy="315" r="4.5" fill="#00e5a0">
+    <animate attributeName="opacity"
+             values="1;.35;1;.6;1"
+             dur="1.4s"
+             repeatCount="indefinite"/>
+  </circle>
+
+  <text x="70" y="319" fill="#00e5a0"
+        font-family="monospace" font-size="11" font-weight="bold">
+    SYSTEM ONLINE
+    <animate attributeName="opacity"
+             values="1;.75;1;.85;1"
+             dur="1.4s"
+             repeatCount="indefinite"/>
+  </text>
+
+  <text x="667" y="319" fill="#fcee09"
+        font-family="monospace" font-size="11"
+        font-weight="bold" text-anchor="end">
+    V.2077
+  </text>
+</svg>
