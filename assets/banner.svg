@@ -110,17 +110,22 @@
     <text x="550" y="70" fill="#fcee09" opacity=".6">ENCRYPTION ACTIVE</text>
   </g>
 
-  <!-- profile -->
-  <path d="M545 125 V220" stroke="#00e5ff" stroke-width=".8" opacity=".4"/>
+<!-- profile -->
+<path d="M545 136 V230"
+      stroke="#00e5ff"
+      stroke-width=".8"
+      opacity=".4"/>
 
-  <g font-family="monospace" font-size="7" letter-spacing=".5">
-    <text x="560" y="143" fill="#ff3864" opacity=".85">PROFILE_ID</text>
-    <text x="560" y="157" fill="#00e5ff">KALDEIRA_01</text>
-    <text x="560" y="177" fill="#ff3864" opacity=".85">CLASS</text>
-    <text x="560" y="191" fill="#00e5ff">DEVELOPER</text>
-    <text x="560" y="211" fill="#ff3864" opacity=".85">LOCATION</text>
-    <text x="560" y="225" fill="#00e5ff">BRAZIL // BR</text>
-  </g>
+<g font-family="monospace" font-size="7" letter-spacing=".5">
+  <text x="560" y="143" fill="#ff3864" opacity=".85">PROFILE_ID</text>
+  <text x="560" y="157" fill="#00e5ff">KALDEIRA_01</text>
+
+  <text x="560" y="177" fill="#ff3864" opacity=".85">CLASS</text>
+  <text x="560" y="191" fill="#00e5ff">DEVELOPER</text>
+
+  <text x="560" y="211" fill="#ff3864" opacity=".85">LOCATION</text>
+  <text x="560" y="225" fill="#00e5ff">BRAZIL // BR</text>
+</g>
 
   <!-- title -->
   <text x="47" y="143" fill="#fcee09"
@@ -205,7 +210,6 @@
     <rect x="351" y="250" width="34" height="23"/>
     <rect x="391" y="250" width="52" height="23"/>
     <rect x="449" y="250" width="73" height="23"/>
-    <rect x="530" y="250" width="90" height="23"/>
   </g>
 
   <g fill="#fcee09" font-family="monospace"
@@ -220,7 +224,6 @@
     <text x="368" y="266">JS</text>
     <text x="417" y="266">ImGui</text>
     <text x="485.5" y="266">Windows</text>
-    <text x="575" y="266">Android</text>
   </g>
 
   <!-- status -->
